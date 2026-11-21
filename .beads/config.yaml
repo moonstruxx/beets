@@ -68,3 +68,5 @@
 # sync.remote: "git+https://github.com/beetbox/beets.git"
 export:
     auto: true
+sync:
+    remote: "git+https://github.com/moonstruxx/beets.git"
